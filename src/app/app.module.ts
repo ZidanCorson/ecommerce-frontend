@@ -8,15 +8,14 @@ import { CoreModule } from './core/core.module';
 
 @NgModule({
   declarations: [
-    AppComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     HttpClientModule,
-    CoreModule
+    CoreModule,
+    AppComponent
   ],
   providers: [],
-  bootstrap: [AppComponent]
 })
 export class AppModule { }
